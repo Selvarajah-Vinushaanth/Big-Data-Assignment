@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lanka Weather Analytics Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Sri Lanka Weather Analytics Dashboard</h1>
+            <p class="subtitle">Historical Weather Data Analysis (2010 - 2024) | 27 Districts</p>
+        </div>
+    </header>
+
+    <nav class="tab-nav">
+        <button class="tab-btn active" onclick="showSection('overview')">Overview</button>
+        <button class="tab-btn" onclick="showSection('temperature')">Temperature</button>
+        <button class="tab-btn" onclick="showSection('precipitation')">Precipitation</button>
+        <button class="tab-btn" onclick="showSection('wind')">Wind Analysis</button>
+        <button class="tab-btn" onclick="showSection('extreme')">Extreme Events</button>
+    </nav>
+
+    <main>
+        <!-- OVERVIEW SECTION -->
+        <section id="overview" class="section active">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🌡️</div>
+                    <div class="stat-value" id="stat-lowest-temp"></div>
+                    <div class="stat-label">Lowest Average Temperature</div>
+                    <div class="stat-detail" id="stat-lowest-detail"></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏜️</div>
+                    <div class="stat-value" id="stat-driest"></div>
+                    <div class="stat-label">Driest District</div>
+                    <div class="stat-detail" id="stat-driest-detail"></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌬️</div>
+                    <div class="stat-value" id="stat-windiest"></div>
+                    <div class="stat-label">Windiest Month</div>
+                    <div class="stat-detail" id="stat-windiest-detail"></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚠️</div>
+                    <div class="stat-value" id="stat-extreme"></div>
+                    <div class="stat-label">Most Extreme Events</div>
+                    <div class="stat-detail" id="stat-extreme-detail"></div>
+                </div>
+            </div>
+
+            <div class="chart-row">
+                <div class="chart-card wide">
+                    <h3>Top 5 Hottest Districts - Overall Average Temperature</h3>
+                    <canvas id="chart-top5-hottest"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-row">
+                <div class="chart-card wide">
+                    <h3>Top 10 Driest Districts - Average Monthly Precipitation (mm)</h3>
+                    <canvas id="chart-driest"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEMPERATURE SECTION -->
+        <section id="temperature" class="section">
+            <h2>Temperature Analysis</h2>
+            
+            <div class="chart-row">
+                <div class="chart-card wide">
+                    <h3>Hottest Month/Season per District</h3>
+                    <div class="table-container">
+                        <table id="table-hottest-month">
+                            <thead>
+                                <tr>
+                                    <th>District</th>
+                                    <th>Hottest Month</th>
+                                    <th>Season</th>
+                                    <th>Avg Temperature (°C)</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-row">
+                <div class="chart-card wide">
+                    <h3>Daily Temperature Fluctuation > 10°C - Percentage by District</h3>
+                    <canvas id="chart-temp-fluctuation"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRECIPITATION SECTION -->
+        <section id="precipitation" class="section">
+            <h2>Precipitation Analysis</h2>
+            
+            <div class="chart-row">
+                <div class="chart-card wide">
+                    <h3>Percentage of Months with Mean Precipitation Hours > 5 per Year</h3>
+                    <canvas id="chart-precip-pct"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-row">
+                <div class="chart-card wide">
+                    <h3>Average Shortwave Radiation - Daylight vs Non-Daylight by District</h3>
+                    <canvas id="chart-radiation"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- WIND SECTION -->
+        <section id="wind" class="section">
+            <h2>Wind Speed Analysis</h2>
+            
+            <div class="chart-row">
+                <div class="chart-card wide">
+                    <h3>Average Wind Speed by Month (All Districts)</h3>
+                    <canvas id="chart-monthly-wind"></canvas>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>Windiest Months</h3>
+                <p id="windiest-months-info"></p>
+            </div>
+        </section>
+
+        <!-- EXTREME EVENTS SECTION -->
+        <section id="extreme" class="section">
+            <h2>Extreme Weather Events</h2>
+            
+            <div class="info-card">
+                <h3>Extreme Weather Definition</h3>
+                <p id="extreme-definition"></p>
+            </div>
+
+            <div class="chart-row">
+                <div class="chart-card">
+                    <h3>Extreme Weather Days by District</h3>
+                    <canvas id="chart-extreme-district"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Extreme Weather Days by Year</h3>
+                    <canvas id="chart-extreme-year"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CMM705 Big Data Programming | Sri Lanka Weather Data Analytics | 2025/26</p>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

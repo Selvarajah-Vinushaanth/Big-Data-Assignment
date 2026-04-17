@@ -1,0 +1,1777 @@
+{
+  "quarterly_stats": [
+    {
+      "city_name": "Ampara",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 14.63,
+      "max_temperature": 34.7,
+      "total_days": 993
+    },
+    {
+      "city_name": "Ampara",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 12.83,
+      "max_temperature": 39.1,
+      "total_days": 979
+    },
+    {
+      "city_name": "Ampara",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 14.54,
+      "max_temperature": 39.8,
+      "total_days": 920
+    },
+    {
+      "city_name": "Ampara",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 12.75,
+      "max_temperature": 38.8,
+      "total_days": 920
+    },
+    {
+      "city_name": "Anuradhapura",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 15.28,
+      "max_temperature": 36.9,
+      "total_days": 993
+    },
+    {
+      "city_name": "Anuradhapura",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 18.9,
+      "max_temperature": 37.5,
+      "total_days": 979
+    },
+    {
+      "city_name": "Anuradhapura",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 23.46,
+      "max_temperature": 37.4,
+      "total_days": 920
+    },
+    {
+      "city_name": "Anuradhapura",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 15.02,
+      "max_temperature": 34.2,
+      "total_days": 920
+    },
+    {
+      "city_name": "Badulla",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 10.55,
+      "max_temperature": 31.6,
+      "total_days": 993
+    },
+    {
+      "city_name": "Badulla",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 9.4,
+      "max_temperature": 33.5,
+      "total_days": 979
+    },
+    {
+      "city_name": "Badulla",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 11.05,
+      "max_temperature": 34.2,
+      "total_days": 920
+    },
+    {
+      "city_name": "Badulla",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 9.21,
+      "max_temperature": 34.2,
+      "total_days": 920
+    },
+    {
+      "city_name": "Bandarawela",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 10.73,
+      "max_temperature": 30.3,
+      "total_days": 993
+    },
+    {
+      "city_name": "Bandarawela",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 9.52,
+      "max_temperature": 29.1,
+      "total_days": 979
+    },
+    {
+      "city_name": "Bandarawela",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 11.43,
+      "max_temperature": 30.2,
+      "total_days": 920
+    },
+    {
+      "city_name": "Bandarawela",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 9.46,
+      "max_temperature": 29.4,
+      "total_days": 920
+    },
+    {
+      "city_name": "Batticaloa",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 17.31,
+      "max_temperature": 33.0,
+      "total_days": 993
+    },
+    {
+      "city_name": "Batticaloa",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 15.93,
+      "max_temperature": 38.9,
+      "total_days": 979
+    },
+    {
+      "city_name": "Batticaloa",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 17.77,
+      "max_temperature": 38.5,
+      "total_days": 920
+    },
+    {
+      "city_name": "Batticaloa",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 15.6,
+      "max_temperature": 37.9,
+      "total_days": 920
+    },
+    {
+      "city_name": "Colombo",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 14.95,
+      "max_temperature": 35.8,
+      "total_days": 993
+    },
+    {
+      "city_name": "Colombo",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 16.85,
+      "max_temperature": 34.2,
+      "total_days": 979
+    },
+    {
+      "city_name": "Colombo",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 19.22,
+      "max_temperature": 30.8,
+      "total_days": 920
+    },
+    {
+      "city_name": "Colombo",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 14.17,
+      "max_temperature": 32.0,
+      "total_days": 920
+    },
+    {
+      "city_name": "Galle",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 13.24,
+      "max_temperature": 35.2,
+      "total_days": 993
+    },
+    {
+      "city_name": "Galle",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 18.48,
+      "max_temperature": 34.0,
+      "total_days": 979
+    },
+    {
+      "city_name": "Galle",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 22.33,
+      "max_temperature": 30.0,
+      "total_days": 920
+    },
+    {
+      "city_name": "Galle",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 15.18,
+      "max_temperature": 31.8,
+      "total_days": 920
+    },
+    {
+      "city_name": "Gampaha",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 14.08,
+      "max_temperature": 37.3,
+      "total_days": 993
+    },
+    {
+      "city_name": "Gampaha",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 15.1,
+      "max_temperature": 36.2,
+      "total_days": 979
+    },
+    {
+      "city_name": "Gampaha",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 17.47,
+      "max_temperature": 31.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Gampaha",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 12.82,
+      "max_temperature": 33.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Hambantota",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 20.01,
+      "max_temperature": 34.3,
+      "total_days": 993
+    },
+    {
+      "city_name": "Hambantota",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 22.41,
+      "max_temperature": 36.5,
+      "total_days": 979
+    },
+    {
+      "city_name": "Hambantota",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 27.77,
+      "max_temperature": 35.2,
+      "total_days": 920
+    },
+    {
+      "city_name": "Hambantota",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 17.47,
+      "max_temperature": 34.8,
+      "total_days": 920
+    },
+    {
+      "city_name": "Jaffna",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 20.04,
+      "max_temperature": 35.5,
+      "total_days": 993
+    },
+    {
+      "city_name": "Jaffna",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 25.58,
+      "max_temperature": 37.0,
+      "total_days": 979
+    },
+    {
+      "city_name": "Jaffna",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 28.88,
+      "max_temperature": 34.1,
+      "total_days": 920
+    },
+    {
+      "city_name": "Jaffna",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 20.54,
+      "max_temperature": 33.1,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kalutara",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 12.97,
+      "max_temperature": 34.2,
+      "total_days": 993
+    },
+    {
+      "city_name": "Kalutara",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 15.97,
+      "max_temperature": 33.5,
+      "total_days": 979
+    },
+    {
+      "city_name": "Kalutara",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 18.44,
+      "max_temperature": 31.0,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kalutara",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 13.47,
+      "max_temperature": 31.4,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kandy",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 14.5,
+      "max_temperature": 34.7,
+      "total_days": 993
+    },
+    {
+      "city_name": "Kandy",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 14.84,
+      "max_temperature": 35.9,
+      "total_days": 979
+    },
+    {
+      "city_name": "Kandy",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 18.24,
+      "max_temperature": 32.2,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kandy",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 12.64,
+      "max_temperature": 30.3,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kegalle",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 13.53,
+      "max_temperature": 38.2,
+      "total_days": 993
+    },
+    {
+      "city_name": "Kegalle",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 14.89,
+      "max_temperature": 38.4,
+      "total_days": 979
+    },
+    {
+      "city_name": "Kegalle",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 16.89,
+      "max_temperature": 32.8,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kegalle",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 11.85,
+      "max_temperature": 33.0,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 18.61,
+      "max_temperature": 37.1,
+      "total_days": 993
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 20.84,
+      "max_temperature": 39.4,
+      "total_days": 979
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 23.62,
+      "max_temperature": 37.4,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 18.0,
+      "max_temperature": 36.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kurunegala",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 15.56,
+      "max_temperature": 38.3,
+      "total_days": 993
+    },
+    {
+      "city_name": "Kurunegala",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 16.4,
+      "max_temperature": 38.0,
+      "total_days": 979
+    },
+    {
+      "city_name": "Kurunegala",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 19.13,
+      "max_temperature": 34.3,
+      "total_days": 920
+    },
+    {
+      "city_name": "Kurunegala",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 13.3,
+      "max_temperature": 32.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Mannar",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 21.49,
+      "max_temperature": 36.8,
+      "total_days": 993
+    },
+    {
+      "city_name": "Mannar",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 26.1,
+      "max_temperature": 37.9,
+      "total_days": 979
+    },
+    {
+      "city_name": "Mannar",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 30.25,
+      "max_temperature": 34.2,
+      "total_days": 920
+    },
+    {
+      "city_name": "Mannar",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 20.19,
+      "max_temperature": 32.9,
+      "total_days": 920
+    },
+    {
+      "city_name": "Matale",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 13.51,
+      "max_temperature": 36.3,
+      "total_days": 993
+    },
+    {
+      "city_name": "Matale",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 15.38,
+      "max_temperature": 36.8,
+      "total_days": 979
+    },
+    {
+      "city_name": "Matale",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 19.17,
+      "max_temperature": 32.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Matale",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 12.17,
+      "max_temperature": 32.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Matara",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 19.21,
+      "max_temperature": 34.1,
+      "total_days": 993
+    },
+    {
+      "city_name": "Matara",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 23.43,
+      "max_temperature": 31.6,
+      "total_days": 979
+    },
+    {
+      "city_name": "Matara",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 27.71,
+      "max_temperature": 30.1,
+      "total_days": 920
+    },
+    {
+      "city_name": "Matara",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 19.46,
+      "max_temperature": 30.5,
+      "total_days": 920
+    },
+    {
+      "city_name": "Moneragala",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 14.65,
+      "max_temperature": 37.1,
+      "total_days": 993
+    },
+    {
+      "city_name": "Moneragala",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 13.23,
+      "max_temperature": 39.1,
+      "total_days": 979
+    },
+    {
+      "city_name": "Moneragala",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 14.71,
+      "max_temperature": 39.4,
+      "total_days": 920
+    },
+    {
+      "city_name": "Moneragala",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 11.84,
+      "max_temperature": 39.3,
+      "total_days": 920
+    },
+    {
+      "city_name": "Mullaitivu",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 17.82,
+      "max_temperature": 35.3,
+      "total_days": 993
+    },
+    {
+      "city_name": "Mullaitivu",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 20.09,
+      "max_temperature": 38.6,
+      "total_days": 979
+    },
+    {
+      "city_name": "Mullaitivu",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 22.12,
+      "max_temperature": 37.7,
+      "total_days": 920
+    },
+    {
+      "city_name": "Mullaitivu",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 17.73,
+      "max_temperature": 36.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 9.48,
+      "max_temperature": 27.1,
+      "total_days": 993
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 12.81,
+      "max_temperature": 25.7,
+      "total_days": 979
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 17.39,
+      "max_temperature": 24.0,
+      "total_days": 920
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 10.19,
+      "max_temperature": 23.5,
+      "total_days": 920
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 13.91,
+      "max_temperature": 36.7,
+      "total_days": 993
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 18.58,
+      "max_temperature": 40.3,
+      "total_days": 979
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 23.52,
+      "max_temperature": 39.5,
+      "total_days": 920
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 14.3,
+      "max_temperature": 37.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Puttalam",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 17.28,
+      "max_temperature": 36.5,
+      "total_days": 993
+    },
+    {
+      "city_name": "Puttalam",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 19.89,
+      "max_temperature": 36.6,
+      "total_days": 979
+    },
+    {
+      "city_name": "Puttalam",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 23.55,
+      "max_temperature": 33.9,
+      "total_days": 920
+    },
+    {
+      "city_name": "Puttalam",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 15.87,
+      "max_temperature": 32.5,
+      "total_days": 920
+    },
+    {
+      "city_name": "Ratnapura",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 9.09,
+      "max_temperature": 35.0,
+      "total_days": 993
+    },
+    {
+      "city_name": "Ratnapura",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 11.5,
+      "max_temperature": 34.2,
+      "total_days": 979
+    },
+    {
+      "city_name": "Ratnapura",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 14.08,
+      "max_temperature": 30.8,
+      "total_days": 920
+    },
+    {
+      "city_name": "Ratnapura",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 10.07,
+      "max_temperature": 30.9,
+      "total_days": 920
+    },
+    {
+      "city_name": "Trincomalee",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 17.27,
+      "max_temperature": 35.2,
+      "total_days": 993
+    },
+    {
+      "city_name": "Trincomalee",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 20.57,
+      "max_temperature": 38.8,
+      "total_days": 979
+    },
+    {
+      "city_name": "Trincomalee",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 23.39,
+      "max_temperature": 37.9,
+      "total_days": 920
+    },
+    {
+      "city_name": "Trincomalee",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 17.16,
+      "max_temperature": 37.0,
+      "total_days": 920
+    },
+    {
+      "city_name": "Vavuniya",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 15.95,
+      "max_temperature": 38.5,
+      "total_days": 993
+    },
+    {
+      "city_name": "Vavuniya",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 18.8,
+      "max_temperature": 39.4,
+      "total_days": 979
+    },
+    {
+      "city_name": "Vavuniya",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 22.28,
+      "max_temperature": 38.7,
+      "total_days": 920
+    },
+    {
+      "city_name": "Vavuniya",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 15.2,
+      "max_temperature": 36.6,
+      "total_days": 920
+    },
+    {
+      "city_name": "Welimada",
+      "quarter": "Q1(Jan-Mar)",
+      "avg_wind_speed": 11.45,
+      "max_temperature": 30.3,
+      "total_days": 993
+    },
+    {
+      "city_name": "Welimada",
+      "quarter": "Q2(Apr-Jun)",
+      "avg_wind_speed": 10.55,
+      "max_temperature": 30.2,
+      "total_days": 979
+    },
+    {
+      "city_name": "Welimada",
+      "quarter": "Q3(Jul-Sep)",
+      "avg_wind_speed": 12.58,
+      "max_temperature": 31.1,
+      "total_days": 920
+    },
+    {
+      "city_name": "Welimada",
+      "quarter": "Q4(Oct-Dec)",
+      "avg_wind_speed": 10.2,
+      "max_temperature": 31.1,
+      "total_days": 920
+    }
+  ],
+  "lowest_avg_temp": {
+    "district": "Nuwara Eliya",
+    "year": 2022,
+    "avg_temperature": 15.29
+  },
+  "driest_districts": [
+    {
+      "city_name": "Mannar",
+      "avg_monthly_precipitation": 87.33,
+      "rank": 1
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "avg_monthly_precipitation": 97.25,
+      "rank": 2
+    },
+    {
+      "city_name": "Hambantota",
+      "avg_monthly_precipitation": 97.96,
+      "rank": 3
+    },
+    {
+      "city_name": "Jaffna",
+      "avg_monthly_precipitation": 103.2,
+      "rank": 4
+    },
+    {
+      "city_name": "Mullaitivu",
+      "avg_monthly_precipitation": 111.19,
+      "rank": 5
+    },
+    {
+      "city_name": "Vavuniya",
+      "avg_monthly_precipitation": 112.86,
+      "rank": 6
+    },
+    {
+      "city_name": "Anuradhapura",
+      "avg_monthly_precipitation": 120.43,
+      "rank": 7
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "avg_monthly_precipitation": 123.91,
+      "rank": 8
+    },
+    {
+      "city_name": "Trincomalee",
+      "avg_monthly_precipitation": 124.15,
+      "rank": 9
+    },
+    {
+      "city_name": "Batticaloa",
+      "avg_monthly_precipitation": 139.09,
+      "rank": 10
+    }
+  ],
+  "radiation_analysis": [
+    {
+      "city_name": "Ampara",
+      "avg_radiation_daylight": 1.585,
+      "avg_daily_total_radiation": 19.2551,
+      "avg_daylight_hours": 12.1235,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Anuradhapura",
+      "avg_radiation_daylight": 1.52,
+      "avg_daily_total_radiation": 18.4614,
+      "avg_daylight_hours": 12.1248,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Badulla",
+      "avg_radiation_daylight": 1.5587,
+      "avg_daily_total_radiation": 18.9243,
+      "avg_daylight_hours": 12.1232,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Bandarawela",
+      "avg_radiation_daylight": 1.5586,
+      "avg_daily_total_radiation": 18.9126,
+      "avg_daylight_hours": 12.123,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Batticaloa",
+      "avg_radiation_daylight": 1.6213,
+      "avg_daily_total_radiation": 19.6953,
+      "avg_daylight_hours": 12.1241,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Colombo",
+      "avg_radiation_daylight": 1.4934,
+      "avg_daily_total_radiation": 18.0935,
+      "avg_daylight_hours": 12.1231,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Galle",
+      "avg_radiation_daylight": 1.596,
+      "avg_daily_total_radiation": 19.3468,
+      "avg_daylight_hours": 12.1221,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Gampaha",
+      "avg_radiation_daylight": 1.4872,
+      "avg_daily_total_radiation": 18.0175,
+      "avg_daylight_hours": 12.1233,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Hambantota",
+      "avg_radiation_daylight": 1.6273,
+      "avg_daily_total_radiation": 19.7354,
+      "avg_daylight_hours": 12.1222,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Jaffna",
+      "avg_radiation_daylight": 1.6445,
+      "avg_daily_total_radiation": 19.9815,
+      "avg_daylight_hours": 12.1265,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Kalutara",
+      "avg_radiation_daylight": 1.5082,
+      "avg_daily_total_radiation": 18.2724,
+      "avg_daylight_hours": 12.1227,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Kandy",
+      "avg_radiation_daylight": 1.5165,
+      "avg_daily_total_radiation": 18.3917,
+      "avg_daylight_hours": 12.1235,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Kegalle",
+      "avg_radiation_daylight": 1.4725,
+      "avg_daily_total_radiation": 17.8418,
+      "avg_daylight_hours": 12.1235,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "avg_radiation_daylight": 1.6268,
+      "avg_daily_total_radiation": 19.7703,
+      "avg_daylight_hours": 12.1262,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Kurunegala",
+      "avg_radiation_daylight": 1.5065,
+      "avg_daily_total_radiation": 18.2602,
+      "avg_daylight_hours": 12.1238,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Mannar",
+      "avg_radiation_daylight": 1.6201,
+      "avg_daily_total_radiation": 19.684,
+      "avg_daylight_hours": 12.1256,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Matale",
+      "avg_radiation_daylight": 1.5226,
+      "avg_daily_total_radiation": 18.4651,
+      "avg_daylight_hours": 12.1238,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Matara",
+      "avg_radiation_daylight": 1.6209,
+      "avg_daily_total_radiation": 19.6467,
+      "avg_daylight_hours": 12.122,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Moneragala",
+      "avg_radiation_daylight": 1.5683,
+      "avg_daily_total_radiation": 19.045,
+      "avg_daylight_hours": 12.123,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Mullaitivu",
+      "avg_radiation_daylight": 1.6447,
+      "avg_daily_total_radiation": 19.9859,
+      "avg_daylight_hours": 12.126,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "avg_radiation_daylight": 1.5257,
+      "avg_daily_total_radiation": 18.5086,
+      "avg_daylight_hours": 12.1232,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "avg_radiation_daylight": 1.5737,
+      "avg_daily_total_radiation": 19.126,
+      "avg_daylight_hours": 12.1243,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Puttalam",
+      "avg_radiation_daylight": 1.5653,
+      "avg_daily_total_radiation": 18.9889,
+      "avg_daylight_hours": 12.1245,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Ratnapura",
+      "avg_radiation_daylight": 1.4378,
+      "avg_daily_total_radiation": 17.4136,
+      "avg_daylight_hours": 12.1229,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Trincomalee",
+      "avg_radiation_daylight": 1.6224,
+      "avg_daily_total_radiation": 19.7123,
+      "avg_daylight_hours": 12.1252,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Vavuniya",
+      "avg_radiation_daylight": 1.5502,
+      "avg_daily_total_radiation": 18.8362,
+      "avg_daylight_hours": 12.1254,
+      "avg_radiation_non_daylight": 0.0
+    },
+    {
+      "city_name": "Welimada",
+      "avg_radiation_daylight": 1.5519,
+      "avg_daily_total_radiation": 18.8353,
+      "avg_daylight_hours": 12.1231,
+      "avg_radiation_non_daylight": 0.0
+    }
+  ],
+  "temp_fluctuation": [
+    {
+      "city_name": "Moneragala",
+      "total_days": 5273,
+      "days_gt_10": 1451,
+      "avg_fluctuation": 8.63,
+      "pct_days_gt_10": 27.52
+    },
+    {
+      "city_name": "Badulla",
+      "total_days": 5273,
+      "days_gt_10": 913,
+      "avg_fluctuation": 7.79,
+      "pct_days_gt_10": 17.31
+    },
+    {
+      "city_name": "Ampara",
+      "total_days": 5273,
+      "days_gt_10": 692,
+      "avg_fluctuation": 7.26,
+      "pct_days_gt_10": 13.12
+    },
+    {
+      "city_name": "Kurunegala",
+      "total_days": 5273,
+      "days_gt_10": 655,
+      "avg_fluctuation": 7.0,
+      "pct_days_gt_10": 12.42
+    },
+    {
+      "city_name": "Kegalle",
+      "total_days": 5273,
+      "days_gt_10": 637,
+      "avg_fluctuation": 6.79,
+      "pct_days_gt_10": 12.08
+    },
+    {
+      "city_name": "Matale",
+      "total_days": 5273,
+      "days_gt_10": 603,
+      "avg_fluctuation": 6.89,
+      "pct_days_gt_10": 11.44
+    },
+    {
+      "city_name": "Vavuniya",
+      "total_days": 5273,
+      "days_gt_10": 602,
+      "avg_fluctuation": 7.54,
+      "pct_days_gt_10": 11.42
+    },
+    {
+      "city_name": "Welimada",
+      "total_days": 5273,
+      "days_gt_10": 559,
+      "avg_fluctuation": 7.35,
+      "pct_days_gt_10": 10.6
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "total_days": 5273,
+      "days_gt_10": 543,
+      "avg_fluctuation": 7.68,
+      "pct_days_gt_10": 10.3
+    },
+    {
+      "city_name": "Bandarawela",
+      "total_days": 5273,
+      "days_gt_10": 532,
+      "avg_fluctuation": 7.27,
+      "pct_days_gt_10": 10.09
+    },
+    {
+      "city_name": "Kandy",
+      "total_days": 5273,
+      "days_gt_10": 499,
+      "avg_fluctuation": 6.8,
+      "pct_days_gt_10": 9.46
+    },
+    {
+      "city_name": "Anuradhapura",
+      "total_days": 5273,
+      "days_gt_10": 444,
+      "avg_fluctuation": 7.24,
+      "pct_days_gt_10": 8.42
+    },
+    {
+      "city_name": "Gampaha",
+      "total_days": 5273,
+      "days_gt_10": 348,
+      "avg_fluctuation": 6.12,
+      "pct_days_gt_10": 6.6
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "total_days": 5273,
+      "days_gt_10": 294,
+      "avg_fluctuation": 6.23,
+      "pct_days_gt_10": 5.58
+    },
+    {
+      "city_name": "Batticaloa",
+      "total_days": 5273,
+      "days_gt_10": 174,
+      "avg_fluctuation": 5.9,
+      "pct_days_gt_10": 3.3
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "total_days": 5273,
+      "days_gt_10": 163,
+      "avg_fluctuation": 6.02,
+      "pct_days_gt_10": 3.09
+    },
+    {
+      "city_name": "Trincomalee",
+      "total_days": 5273,
+      "days_gt_10": 156,
+      "avg_fluctuation": 5.74,
+      "pct_days_gt_10": 2.96
+    },
+    {
+      "city_name": "Ratnapura",
+      "total_days": 5273,
+      "days_gt_10": 141,
+      "avg_fluctuation": 6.09,
+      "pct_days_gt_10": 2.67
+    },
+    {
+      "city_name": "Puttalam",
+      "total_days": 5273,
+      "days_gt_10": 107,
+      "avg_fluctuation": 5.03,
+      "pct_days_gt_10": 2.03
+    },
+    {
+      "city_name": "Mannar",
+      "total_days": 5273,
+      "days_gt_10": 98,
+      "avg_fluctuation": 4.79,
+      "pct_days_gt_10": 1.86
+    },
+    {
+      "city_name": "Colombo",
+      "total_days": 5273,
+      "days_gt_10": 72,
+      "avg_fluctuation": 5.21,
+      "pct_days_gt_10": 1.37
+    },
+    {
+      "city_name": "Mullaitivu",
+      "total_days": 5273,
+      "days_gt_10": 66,
+      "avg_fluctuation": 5.52,
+      "pct_days_gt_10": 1.25
+    },
+    {
+      "city_name": "Kalutara",
+      "total_days": 5273,
+      "days_gt_10": 18,
+      "avg_fluctuation": 4.91,
+      "pct_days_gt_10": 0.34
+    },
+    {
+      "city_name": "Galle",
+      "total_days": 5273,
+      "days_gt_10": 12,
+      "avg_fluctuation": 4.12,
+      "pct_days_gt_10": 0.23
+    },
+    {
+      "city_name": "Hambantota",
+      "total_days": 5273,
+      "days_gt_10": 9,
+      "avg_fluctuation": 5.71,
+      "pct_days_gt_10": 0.17
+    },
+    {
+      "city_name": "Jaffna",
+      "total_days": 5273,
+      "days_gt_10": 7,
+      "avg_fluctuation": 3.64,
+      "pct_days_gt_10": 0.13
+    },
+    {
+      "city_name": "Matara",
+      "total_days": 5273,
+      "days_gt_10": 0,
+      "avg_fluctuation": 3.45,
+      "pct_days_gt_10": 0.0
+    }
+  ],
+  "windiest_months": [
+    6,
+    7,
+    8
+  ],
+  "monthly_wind_avg": [
+    {
+      "month": 1,
+      "avg_wind_speed": 15.11
+    },
+    {
+      "month": 2,
+      "avg_wind_speed": 15.08
+    },
+    {
+      "month": 3,
+      "avg_wind_speed": 13.64
+    },
+    {
+      "month": 4,
+      "avg_wind_speed": 12.62
+    },
+    {
+      "month": 5,
+      "avg_wind_speed": 17.85
+    },
+    {
+      "month": 6,
+      "avg_wind_speed": 21.09
+    },
+    {
+      "month": 7,
+      "avg_wind_speed": 20.62
+    },
+    {
+      "month": 8,
+      "avg_wind_speed": 20.22
+    },
+    {
+      "month": 9,
+      "avg_wind_speed": 18.97
+    },
+    {
+      "month": 10,
+      "avg_wind_speed": 15.06
+    },
+    {
+      "month": 11,
+      "avg_wind_speed": 12.93
+    },
+    {
+      "month": 12,
+      "avg_wind_speed": 14.68
+    }
+  ],
+  "hottest_month_district": [
+    {
+      "city_name": "Ampara",
+      "month_name": "July",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.38
+    },
+    {
+      "city_name": "Anuradhapura",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 28.14
+    },
+    {
+      "city_name": "Badulla",
+      "month_name": "July",
+      "season": "Southwest Monsoon",
+      "avg_temp": 25.17
+    },
+    {
+      "city_name": "Bandarawela",
+      "month_name": "July",
+      "season": "Southwest Monsoon",
+      "avg_temp": 21.7
+    },
+    {
+      "city_name": "Batticaloa",
+      "month_name": "June",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.74
+    },
+    {
+      "city_name": "Colombo",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 27.52
+    },
+    {
+      "city_name": "Galle",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 27.31
+    },
+    {
+      "city_name": "Gampaha",
+      "month_name": "March",
+      "season": "First Inter-monsoon",
+      "avg_temp": 27.48
+    },
+    {
+      "city_name": "Hambantota",
+      "month_name": "July",
+      "season": "Southwest Monsoon",
+      "avg_temp": 28.18
+    },
+    {
+      "city_name": "Jaffna",
+      "month_name": "May",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.36
+    },
+    {
+      "city_name": "Kalutara",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 27.28
+    },
+    {
+      "city_name": "Kandy",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 25.23
+    },
+    {
+      "city_name": "Kegalle",
+      "month_name": "March",
+      "season": "First Inter-monsoon",
+      "avg_temp": 26.92
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "month_name": "June",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.66
+    },
+    {
+      "city_name": "Kurunegala",
+      "month_name": "March",
+      "season": "First Inter-monsoon",
+      "avg_temp": 27.54
+    },
+    {
+      "city_name": "Mannar",
+      "month_name": "May",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.13
+    },
+    {
+      "city_name": "Matale",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 26.23
+    },
+    {
+      "city_name": "Matara",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 27.48
+    },
+    {
+      "city_name": "Moneragala",
+      "month_name": "July",
+      "season": "Southwest Monsoon",
+      "avg_temp": 28.24
+    },
+    {
+      "city_name": "Mullaitivu",
+      "month_name": "June",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.84
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "month_name": "May",
+      "season": "Southwest Monsoon",
+      "avg_temp": 17.61
+    },
+    {
+      "city_name": "Polonnaruwa",
+      "month_name": "June",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.32
+    },
+    {
+      "city_name": "Puttalam",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 28.07
+    },
+    {
+      "city_name": "Ratnapura",
+      "month_name": "April",
+      "season": "First Inter-monsoon",
+      "avg_temp": 26.22
+    },
+    {
+      "city_name": "Trincomalee",
+      "month_name": "June",
+      "season": "Southwest Monsoon",
+      "avg_temp": 29.67
+    },
+    {
+      "city_name": "Vavuniya",
+      "month_name": "June",
+      "season": "Southwest Monsoon",
+      "avg_temp": 28.69
+    },
+    {
+      "city_name": "Welimada",
+      "month_name": "July",
+      "season": "Southwest Monsoon",
+      "avg_temp": 22.69
+    }
+  ],
+  "top5_hottest": [
+    {
+      "city_name": "Mullaitivu",
+      "overall_avg_temp": 27.78
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "overall_avg_temp": 27.76
+    },
+    {
+      "city_name": "Trincomalee",
+      "overall_avg_temp": 27.73
+    },
+    {
+      "city_name": "Jaffna",
+      "overall_avg_temp": 27.72
+    },
+    {
+      "city_name": "Mannar",
+      "overall_avg_temp": 27.63
+    }
+  ],
+  "precip_hours_pct": [
+    {
+      "year": 2010,
+      "total_months": 12,
+      "months_above_5": 9,
+      "pct_months_above_5": 75.0
+    },
+    {
+      "year": 2011,
+      "total_months": 12,
+      "months_above_5": 11,
+      "pct_months_above_5": 91.67
+    },
+    {
+      "year": 2012,
+      "total_months": 12,
+      "months_above_5": 8,
+      "pct_months_above_5": 66.67
+    },
+    {
+      "year": 2013,
+      "total_months": 12,
+      "months_above_5": 10,
+      "pct_months_above_5": 83.33
+    },
+    {
+      "year": 2014,
+      "total_months": 12,
+      "months_above_5": 10,
+      "pct_months_above_5": 83.33
+    },
+    {
+      "year": 2015,
+      "total_months": 12,
+      "months_above_5": 10,
+      "pct_months_above_5": 83.33
+    },
+    {
+      "year": 2016,
+      "total_months": 12,
+      "months_above_5": 7,
+      "pct_months_above_5": 58.33
+    },
+    {
+      "year": 2017,
+      "total_months": 12,
+      "months_above_5": 10,
+      "pct_months_above_5": 83.33
+    },
+    {
+      "year": 2018,
+      "total_months": 12,
+      "months_above_5": 10,
+      "pct_months_above_5": 83.33
+    },
+    {
+      "year": 2019,
+      "total_months": 12,
+      "months_above_5": 10,
+      "pct_months_above_5": 83.33
+    },
+    {
+      "year": 2020,
+      "total_months": 12,
+      "months_above_5": 9,
+      "pct_months_above_5": 75.0
+    },
+    {
+      "year": 2021,
+      "total_months": 12,
+      "months_above_5": 11,
+      "pct_months_above_5": 91.67
+    },
+    {
+      "year": 2022,
+      "total_months": 12,
+      "months_above_5": 10,
+      "pct_months_above_5": 83.33
+    },
+    {
+      "year": 2023,
+      "total_months": 12,
+      "months_above_5": 12,
+      "pct_months_above_5": 100.0
+    },
+    {
+      "year": 2024,
+      "total_months": 6,
+      "months_above_5": 4,
+      "pct_months_above_5": 66.67
+    }
+  ],
+  "extreme_weather_district": [
+    {
+      "city_name": "Polonnaruwa",
+      "extreme_days": 931,
+      "total_days": 5273,
+      "pct_extreme": 17.66
+    },
+    {
+      "city_name": "Trincomalee",
+      "extreme_days": 738,
+      "total_days": 5273,
+      "pct_extreme": 14.0
+    },
+    {
+      "city_name": "Mullaitivu",
+      "extreme_days": 682,
+      "total_days": 5273,
+      "pct_extreme": 12.93
+    },
+    {
+      "city_name": "Kilinochchi[1]",
+      "extreme_days": 665,
+      "total_days": 5273,
+      "pct_extreme": 12.61
+    },
+    {
+      "city_name": "Vavuniya",
+      "extreme_days": 403,
+      "total_days": 5273,
+      "pct_extreme": 7.64
+    },
+    {
+      "city_name": "Moneragala",
+      "extreme_days": 403,
+      "total_days": 5273,
+      "pct_extreme": 7.64
+    },
+    {
+      "city_name": "Ampara",
+      "extreme_days": 394,
+      "total_days": 5273,
+      "pct_extreme": 7.47
+    },
+    {
+      "city_name": "Batticaloa",
+      "extreme_days": 225,
+      "total_days": 5273,
+      "pct_extreme": 4.27
+    },
+    {
+      "city_name": "Hambantota",
+      "extreme_days": 159,
+      "total_days": 5273,
+      "pct_extreme": 3.02
+    },
+    {
+      "city_name": "Mannar",
+      "extreme_days": 129,
+      "total_days": 5273,
+      "pct_extreme": 2.45
+    },
+    {
+      "city_name": "Anuradhapura",
+      "extreme_days": 89,
+      "total_days": 5273,
+      "pct_extreme": 1.69
+    },
+    {
+      "city_name": "Kurunegala",
+      "extreme_days": 87,
+      "total_days": 5273,
+      "pct_extreme": 1.65
+    },
+    {
+      "city_name": "Kegalle",
+      "extreme_days": 64,
+      "total_days": 5273,
+      "pct_extreme": 1.21
+    },
+    {
+      "city_name": "Jaffna",
+      "extreme_days": 53,
+      "total_days": 5273,
+      "pct_extreme": 1.01
+    },
+    {
+      "city_name": "Gampaha",
+      "extreme_days": 20,
+      "total_days": 5273,
+      "pct_extreme": 0.38
+    },
+    {
+      "city_name": "Puttalam",
+      "extreme_days": 19,
+      "total_days": 5273,
+      "pct_extreme": 0.36
+    },
+    {
+      "city_name": "Matale",
+      "extreme_days": 12,
+      "total_days": 5273,
+      "pct_extreme": 0.23
+    },
+    {
+      "city_name": "Badulla",
+      "extreme_days": 11,
+      "total_days": 5273,
+      "pct_extreme": 0.21
+    },
+    {
+      "city_name": "Matara",
+      "extreme_days": 8,
+      "total_days": 5273,
+      "pct_extreme": 0.15
+    },
+    {
+      "city_name": "Kandy",
+      "extreme_days": 7,
+      "total_days": 5273,
+      "pct_extreme": 0.13
+    },
+    {
+      "city_name": "Colombo",
+      "extreme_days": 4,
+      "total_days": 5273,
+      "pct_extreme": 0.08
+    },
+    {
+      "city_name": "Galle",
+      "extreme_days": 4,
+      "total_days": 5273,
+      "pct_extreme": 0.08
+    },
+    {
+      "city_name": "Bandarawela",
+      "extreme_days": 0,
+      "total_days": 5273,
+      "pct_extreme": 0.0
+    },
+    {
+      "city_name": "Kalutara",
+      "extreme_days": 0,
+      "total_days": 5273,
+      "pct_extreme": 0.0
+    },
+    {
+      "city_name": "Nuwara Eliya",
+      "extreme_days": 0,
+      "total_days": 5273,
+      "pct_extreme": 0.0
+    },
+    {
+      "city_name": "Ratnapura",
+      "extreme_days": 0,
+      "total_days": 5273,
+      "pct_extreme": 0.0
+    },
+    {
+      "city_name": "Welimada",
+      "extreme_days": 0,
+      "total_days": 5273,
+      "pct_extreme": 0.0
+    }
+  ],
+  "extreme_weather_year": [
+    {
+      "year": 2010,
+      "extreme_days": 142,
+      "total_days": 9855
+    },
+    {
+      "year": 2011,
+      "extreme_days": 199,
+      "total_days": 9855
+    },
+    {
+      "year": 2012,
+      "extreme_days": 479,
+      "total_days": 9882
+    },
+    {
+      "year": 2013,
+      "extreme_days": 254,
+      "total_days": 9855
+    },
+    {
+      "year": 2014,
+      "extreme_days": 407,
+      "total_days": 9855
+    },
+    {
+      "year": 2015,
+      "extreme_days": 159,
+      "total_days": 9855
+    },
+    {
+      "year": 2016,
+      "extreme_days": 307,
+      "total_days": 9882
+    },
+    {
+      "year": 2017,
+      "extreme_days": 551,
+      "total_days": 9855
+    },
+    {
+      "year": 2018,
+      "extreme_days": 449,
+      "total_days": 9855
+    },
+    {
+      "year": 2019,
+      "extreme_days": 609,
+      "total_days": 9855
+    },
+    {
+      "year": 2020,
+      "extreme_days": 385,
+      "total_days": 9882
+    },
+    {
+      "year": 2021,
+      "extreme_days": 280,
+      "total_days": 9855
+    },
+    {
+      "year": 2022,
+      "extreme_days": 182,
+      "total_days": 9855
+    },
+    {
+      "year": 2023,
+      "extreme_days": 465,
+      "total_days": 9855
+    },
+    {
+      "year": 2024,
+      "extreme_days": 239,
+      "total_days": 4320
+    }
+  ],
+  "extreme_thresholds": {
+    "temp_threshold": 36.0,
+    "et0_threshold": 6.47
+  }
+}
